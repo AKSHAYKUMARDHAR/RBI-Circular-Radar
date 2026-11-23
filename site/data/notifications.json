@@ -1,6 +1,205 @@
 {
  "notifications": [
   {
+   "id": 13756,
+   "rbi_no": "RBI/2026-27/307",
+   "date": "2026-11-23",
+   "title": "Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT307C0BF88BB07734852972E54F8B576AAC7.PDF",
+   "pages": 2,
+   "sha256": "92c6253bbad8f6fd09c0b308ca9043880ca43e1c584b290f985557eca95fca49",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Ensure securitisation notes are issued, held, and transferred only in dematerialised form, maintaining a minimum ticket size of ₹1 Crore.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The issuance, holding and subsequent transfer of securitisation notes under these Directions shall only be in a dematerialised form. The minimum ticket size shall be ₹1 Crore at the time of issuance as well as at any subsequent transfers."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India ( All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026",
+     "source": "both",
+     "type": "aifis",
+     "label": "All-India financial institutions"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 0,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-23T13:26:30Z"
+  },
+  {
+   "id": 13755,
+   "rbi_no": "RBI/2026-27/306",
+   "date": "2026-11-23",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3067514ABFAA5774374811512162FA39EB4.PDF",
+   "pages": 2,
+   "sha256": "08528f0d9e8fd3dfc9c586f598e4f8f05260e46d0a18f31da176e4e5fc54aa23",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Ensure all issuances, holdings, transfers, and public offers of securitisation notes comply with the dematerialised form and ₹1 crore minimum ticket size requirements.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The issuance, holding and subsequent transfer of securitisation notes under these Directions shall only be in a dematerialised form. The minimum ticket size shall be ₹1 Crore at the time of issuance as well as at any subsequent transfers."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India ( Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026",
+     "source": "both",
+     "type": "nbfcs",
+     "label": "NBFCs (including HFCs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-23T13:26:16Z"
+  },
+  {
+   "id": 13754,
+   "rbi_no": "RBI/2026-27/305",
+   "date": "2026-11-23",
+   "title": "Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT30511C215AE336743B58993F87C02ECC002.PDF",
+   "pages": 2,
+   "sha256": "062e4699fcbcb066269a07c8bafde28ac1249775be8c92a7aa9097df4cabc65d",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Ensure securitisation notes are issued, held, and transferred only in dematerialised form with a minimum ticket size of ₹1 Crore.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The issuance, holding and subsequent transfer of securitisation notes under these Directions shall only be in a dematerialised form. The minimum ticket size shall be ₹1 Crore"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India ( Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
+     "source": "both",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India ( Small Finance Banks - Securitisation Transactions) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-23T13:25:25Z"
+  },
+  {
+   "id": 13753,
+   "rbi_no": "RBI/2026-27/304",
+   "date": "2026-11-23",
+   "title": "Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3043637FDEB03CF4D13A0F337D17BF78F0B.PDF",
+   "pages": 2,
+   "sha256": "71c4edd49692576454cf89b92b80b0769459efde633742ddc7b5e26912376360",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Ensure all issuance, holding, and subsequent transfers of securitisation notes comply with the dematerialised form and ₹1 crore minimum ticket size requirements.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The issuance, holding and subsequent transfer of securitisation notes under these Directions shall only be in a dematerialised form. The minimum ticket size shall be ₹1 crore"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India ( Commercial Banks - Securitisation Transactions) Amendment Directions, 2026",
+     "source": "both",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Commercial Banks - Securitisation Transactions) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-23T13:25:06Z"
+  },
+  {
    "id": 13752,
    "rbi_no": "RBI/DPSS/2026-27/476",
    "date": "2026-11-11",
@@ -3450,7 +3649,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-11-11T18:07:31Z",
+ "generated_at": "2026-11-23T13:26:30Z",
  "entity_types": [
   {
    "type": "commercial_banks",
