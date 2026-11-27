@@ -1,0 +1,43 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13766",
+ "sha256": "5a7e18e45b8760ec12f32b31f8727071ad2a9347ec4eb8b0f185152c1c983270",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "usage": {
+  "input_tokens": 3452,
+  "output_tokens": 308
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "regional_rural_banks",
+    "quote": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Implement the SOP for identifying highly suspicious transactions and accounts, placing debit holds, notifying customers, and handling police reporting.",
+  "action_quote": "A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts, based on objective parameters",
+  "action_page": 3,
+  "effective_date": {
+   "date": "2027-07-01",
+   "quote": "These Directions shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Regional Rural Banks-Know Your Customer) Directions, 2025"
+ }
+}

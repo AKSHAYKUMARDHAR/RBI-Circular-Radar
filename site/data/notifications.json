@@ -1,6 +1,303 @@
 {
  "notifications": [
   {
+   "id": 13768,
+   "rbi_no": null,
+   "date": "2026-11-27",
+   "title": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3160034F4085AC24678A877596FB6913F30.PDF",
+   "pages": 5,
+   "sha256": "8f3bba6116c21f3a8a451e5d5a0a92ebb82a058442cada5515e4741ab3669a46",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Implement a Standard Operating Procedure to identify and handle highly suspicious transactions and accounts, including placing debit holds and reporting to authorities.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts, based on objective parameters"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
+     "source": "both",
+     "type": "payments_banks",
+     "label": "Payments banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Payment Banks-Know Your Customer) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-27T23:01:22Z"
+  },
+  {
+   "id": 13767,
+   "rbi_no": null,
+   "date": "2026-11-27",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13767&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT31549F0D9FEE2FD4B3F82B48E08FEE4C6FD.PDF",
+   "pages": 5,
+   "sha256": "b37420dd090cf9d911c3f66d0ef923f191f58d24692b21db36f1424503ac34b8",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Implement a Standard Operating Procedure to identify highly suspicious accounts, place debit holds, notify customers, and report to police authorities.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "direct banks by way of a Standard Operating Procedure (SOP) to identify, while protecting genuine customers from inconvenience, highly suspicious transaction / account"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Urban Co-operative Banks-Know Your Customer) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-27T23:01:16Z"
+  },
+  {
+   "id": 13766,
+   "rbi_no": null,
+   "date": "2026-11-27",
+   "title": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13766&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3145E619244785C4FBD902150185BB9994F.PDF",
+   "pages": 5,
+   "sha256": "5a7e18e45b8760ec12f32b31f8727071ad2a9347ec4eb8b0f185152c1c983270",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Implement the SOP for identifying highly suspicious transactions and accounts, placing debit holds, notifying customers, and handling police reporting.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts, based on objective parameters"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "regional_rural_banks",
+     "label": "Regional rural banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Regional Rural Banks-Know Your Customer) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-27T23:01:08Z"
+  },
+  {
+   "id": 13765,
+   "rbi_no": null,
+   "date": "2026-11-27",
+   "title": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3131A6E10F0F2D948FA91ED1E6CB60D6772.PDF",
+   "pages": 5,
+   "sha256": "bd2564892d16a0727d54b17f00aa1776c0fff866a83ca6b9d8f08480c41cfdf7",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Implement the Standard Operating Procedure (SOP) to identify and handle highly suspicious transactions and accounts, including placing and managing debit holds.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "direct banks by way of a Standard Operating Procedure (SOP) to identify, while protecting genuine customers from inconvenience, highly suspicious transaction / account"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "local_area_banks",
+     "label": "Local area banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Local Area Banks-Know Your Customer) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-27T23:01:00Z"
+  },
+  {
+   "id": 13764,
+   "rbi_no": null,
+   "date": "2026-11-27",
+   "title": "Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13764&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3124A40B3EDFBCF4DAA920AC3E218C451BB.PDF",
+   "pages": 5,
+   "sha256": "0937b4dededb61cb7208aa98476c2bc506e545355097e8f6fb5ea64f52264f62",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Banks must implement a Standard Operating Procedure to identify highly suspicious transactions and accounts, apply debit holds, notify customers, and follow prescribed timelines.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Small Finance Banks-Know Your Customer) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-27T23:00:53Z"
+  },
+  {
+   "id": 13763,
+   "rbi_no": null,
+   "date": "2026-11-27",
+   "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT311F735490DD0924A92AEB17144557F391A.PDF",
+   "pages": 5,
+   "sha256": "1e9630d299b36aacba81e84d4ee724eaaf92a60ad79db49a525c13f47728cda9",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Implement standard operating procedures to identify highly suspicious transactions and accounts, apply debit holds when necessary, notify customers, and handle investigations and grievances.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Commercial Banks-Know Your Customer) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-27T23:00:45Z"
+  },
+  {
    "id": 13762,
    "rbi_no": null,
    "date": "2026-11-27",
@@ -4292,7 +4589,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-11-27T14:49:46Z",
+ "generated_at": "2026-11-27T23:01:22Z",
  "entity_types": [
   {
    "type": "commercial_banks",

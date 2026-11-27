@@ -1,0 +1,43 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13767",
+ "sha256": "b37420dd090cf9d911c3f66d0ef923f191f58d24692b21db36f1424503ac34b8",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "usage": {
+  "input_tokens": 3464,
+  "output_tokens": 315
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "urban_coop_banks",
+    "quote": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Implement a Standard Operating Procedure to identify highly suspicious accounts, place debit holds, notify customers, and report to police authorities.",
+  "action_quote": "direct banks by way of a Standard Operating Procedure (SOP) to identify, while protecting genuine customers from inconvenience, highly suspicious transaction / account",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2027-07-01",
+   "quote": "These Directions shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Urban Co-operative Banks-Know Your Customer) Directions, 2025"
+ }
+}

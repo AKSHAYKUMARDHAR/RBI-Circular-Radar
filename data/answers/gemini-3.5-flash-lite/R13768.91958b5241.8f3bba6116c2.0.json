@@ -1,0 +1,43 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13768",
+ "sha256": "8f3bba6116c21f3a8a451e5d5a0a92ebb82a058442cada5515e4741ab3669a46",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "usage": {
+  "input_tokens": 3443,
+  "output_tokens": 302
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "payments_banks",
+    "quote": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Implement a Standard Operating Procedure to identify and handle highly suspicious transactions and accounts, including placing debit holds and reporting to authorities.",
+  "action_quote": "A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts, based on objective parameters",
+  "action_page": 3,
+  "effective_date": {
+   "date": "2027-07-01",
+   "quote": "These Directions shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Payment Banks-Know Your Customer) Directions, 2025"
+ }
+}
