@@ -1,0 +1,72 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13761",
+ "sha256": "905bae5f686c8d925c8f2507636de9f2991e1615a27c4c92fe6171009cc06fc5",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "usage": {
+  "input_tokens": 4805,
+  "output_tokens": 657
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks / Authorised Payment System Providers and System Participants",
+    "page": 1
+   },
+   {
+    "entity_type": "regional_rural_banks",
+    "quote": "All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks / Authorised Payment System Providers and System Participants",
+    "page": 1
+   },
+   {
+    "entity_type": "urban_coop_banks",
+    "quote": "All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks / Authorised Payment System Providers and System Participants",
+    "page": 1
+   },
+   {
+    "entity_type": "rural_coop_banks",
+    "quote": "All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks / Authorised Payment System Providers and System Participants",
+    "page": 1
+   },
+   {
+    "entity_type": "payment_operators",
+    "quote": "All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks / Authorised Payment System Providers and System Participants",
+    "page": 1
+   },
+   {
+    "entity_type": "ppi_issuers",
+    "quote": "full-KYC Prepaid Payment Instruments (issued by banks and non-bank PPI Issuers in India) and UPI.",
+    "page": 6
+   }
+  ],
+  "kind": "new_direction",
+  "action_required": "yes",
+  "action": "Comply with consolidated master directions governing cash withdrawals at ATMs and PoS terminals, transaction limits, charges, and security controls.",
+  "action_quote": "RBI consolidates circulars pertaining to cash withdrawal transactions at Automated Teller Machines (ATMs) and Point of Sale (PoS) and issues the Directions hereinafter specified.",
+  "action_page": 3,
+  "effective_date": {
+   "date": "2026-11-27",
+   "quote": "These Directions shall be called the Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026 and shall be effective immediately.",
+   "page": 3
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "none"
+ }
+}
