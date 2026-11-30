@@ -1,6 +1,276 @@
 {
  "notifications": [
   {
+   "id": 13772,
+   "rbi_no": "RBI/DOR/2026-27/319",
+   "date": "2026-11-30",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT319FD2C87C4147E488DA7D8B56B8A007A9E.PDF",
+   "pages": 9,
+   "sha256": "45d623491f96a84179d0e506bc6e53322ec6152cf739a03a829f5de6486d0a19",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Eligible credit co-operative societies seeking to convert into urban co-operative banks may apply on-tap to RBI with the prescribed documents.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "The application along with other related documents as prescribed in Annex, may be submitted anytime to RBI through the PRAVAAH portal"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks – Prudential Norms on Capital Adequacy) Directions, 2025",
+     "source": "both",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "status": "check",
+    "page": 1,
+    "quote": "November 30, 2026",
+    "note": "model read 2026-11-30 but its quote doesn't show it"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-30T22:43:40Z"
+  },
+  {
+   "id": 13771,
+   "rbi_no": "RBI/DOR/2026-27/318",
+   "date": "2026-11-30",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT318467DF6D94835493AAE771B18E92295FB.PDF",
+   "pages": 1,
+   "sha256": "b42ead41a77a6b9142470d53a0162eec37eb5e5be708fc42f9d9eba7c6b8c08b",
+   "kind": "withdrawal",
+   "action_required": "no",
+   "action": "No action required as the notification merely repeals and replaces the previous guidelines.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "hereby repeals the Reserve Bank of India (Urban Co- operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2025"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+     "source": "model",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "status": "check",
+    "page": 1,
+    "quote": "November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+    "note": "model read 2026-11-30 but its quote doesn't show it"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-30T22:43:33Z"
+  },
+  {
+   "id": 13770,
+   "rbi_no": "RBI/2026-27/317",
+   "date": "2026-11-30",
+   "title": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/317NT618B4E4FC2484F6EAC2C55C8885BA5C8.PDF",
+   "pages": 1,
+   "sha256": "3ff164fb163bd9bac9062697d781720c41da80cea8467b54fd455abd3565c199",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Undertake appropriate measures to ensure strict compliance with the Supreme Court Order.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "Authorised Persons are hereby directed to undertake appropriate measures to ensure strict compliance with the above Supreme Court Order."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "To All Authorised Persons",
+     "source": "both",
+     "type": "authorised_dealers",
+     "label": "Authorised dealers and money changers"
+    }
+   ],
+   "effective_date": {
+    "status": "check",
+    "page": 1,
+    "quote": "November 30, 2026",
+    "note": "model read 2026-11-30 but its quote doesn't show it"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Master Direction – Money Changing Activities",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-30T22:43:27Z"
+  },
+  {
+   "id": 13769,
+   "rbi_no": "RBI/FMRD/2026-27/480",
+   "date": "2026-11-30",
+   "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/480MD2CA163844BCE48D289AAA0874E148BB3.PDF",
+   "pages": 10,
+   "sha256": "7e72e41ccb40990daa1a6d50214389851bc39570056381144815ea699e0cdddf",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Participants must comply with prudential borrowing and lending limits, execution venues, reporting requirements, and membership rules for NDS-CALL.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "These Directions shall be applicable to all transactions undertaken by eligible participants in the call, notice and term money markets."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "To All Eligible Market Participants",
+     "source": "rules",
+     "type": "other",
+     "label": "Others addressed (market participants, agencies, the public)"
+    },
+    {
+     "status": "verified",
+     "page": 4,
+     "quote": "Scheduled Commercial Banks (excluding Local Area Banks);",
+     "source": "model",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    },
+    {
+     "status": "verified",
+     "page": 4,
+     "quote": "Small Finance Banks;",
+     "source": "model",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    },
+    {
+     "status": "verified",
+     "page": 4,
+     "quote": "Payments Banks shall be eligible to participate in the call and notice money markets",
+     "source": "model",
+     "type": "payments_banks",
+     "label": "Payments banks"
+    },
+    {
+     "status": "verified",
+     "page": 4,
+     "quote": "Regional Rural Banks;",
+     "source": "model",
+     "type": "regional_rural_banks",
+     "label": "Regional rural banks"
+    },
+    {
+     "status": "verified",
+     "page": 4,
+     "quote": "State Co-operative Banks, District Central Co-operative Banks and Urban Co-operative Banks",
+     "source": "model",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    },
+    {
+     "status": "verified",
+     "page": 4,
+     "quote": "State Co-operative Banks, District Central Co-operative Banks and Urban Co-operative Banks",
+     "source": "model",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    },
+    {
+     "status": "verified",
+     "page": 4,
+     "quote": "AIFIs and NBFCs, including Housing Finance Companies (HFCs), but excluding NBFCs - Base layer",
+     "source": "model",
+     "type": "aifis",
+     "label": "All-India financial institutions"
+    },
+    {
+     "status": "verified",
+     "page": 4,
+     "quote": "Standalone Primary Dealers.",
+     "source": "model",
+     "type": "primary_dealers",
+     "label": "Primary dealers"
+    },
+    {
+     "status": "check",
+     "page": 4,
+     "quote": "AIFIs and NBFCs, including Housing Finance Companies (HFCs), but excluding NBFCs - Base layer",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "nbfcs",
+     "label": "NBFCs (including HFCs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-11-30",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into force with immediate effect",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-11-30T22:43:19Z"
+  },
+  {
    "id": 13768,
    "rbi_no": null,
    "date": "2026-11-27",
@@ -4589,7 +4859,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-11-27T23:01:22Z",
+ "generated_at": "2026-11-30T22:43:40Z",
  "entity_types": [
   {
    "type": "commercial_banks",

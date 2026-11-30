@@ -1,0 +1,93 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13769",
+ "sha256": "7e72e41ccb40990daa1a6d50214389851bc39570056381144815ea699e0cdddf",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "usage": {
+  "input_tokens": 5194,
+  "output_tokens": 670
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "Scheduled Commercial Banks (excluding Local Area Banks);",
+    "page": 4
+   },
+   {
+    "entity_type": "small_finance_banks",
+    "quote": "Small Finance Banks;",
+    "page": 4
+   },
+   {
+    "entity_type": "payments_banks",
+    "quote": "Payments Banks shall be eligible to participate in the call and notice money markets",
+    "page": 4
+   },
+   {
+    "entity_type": "regional_rural_banks",
+    "quote": "Regional Rural Banks;",
+    "page": 4
+   },
+   {
+    "entity_type": "urban_coop_banks",
+    "quote": "State Co-operative Banks, District Central Co-operative Banks and Urban Co-operative Banks",
+    "page": 4
+   },
+   {
+    "entity_type": "rural_coop_banks",
+    "quote": "State Co-operative Banks, District Central Co-operative Banks and Urban Co-operative Banks",
+    "page": 4
+   },
+   {
+    "entity_type": "aifis",
+    "quote": "AIFIs and NBFCs, including Housing Finance Companies (HFCs), but excluding NBFCs - Base layer",
+    "page": 4
+   },
+   {
+    "entity_type": "nbfcs",
+    "quote": "AIFIs and NBFCs, including Housing Finance Companies (HFCs), but excluding NBFCs - Base layer",
+    "page": 4
+   },
+   {
+    "entity_type": "primary_dealers",
+    "quote": "Standalone Primary Dealers.",
+    "page": 4
+   },
+   {
+    "entity_type": "other",
+    "quote": "Companies shall be eligible to participate in the term money market as lenders.",
+    "page": 4
+   }
+  ],
+  "kind": "new_direction",
+  "action_required": "yes",
+  "action": "Participants must comply with prudential borrowing and lending limits, execution venues, reporting requirements, and membership rules for NDS-CALL.",
+  "action_quote": "These Directions shall be applicable to all transactions undertaken by eligible participants in the call, notice and term money markets.",
+  "action_page": 2,
+  "effective_date": {
+   "date": "2026-11-30",
+   "quote": "These Directions shall come into force with immediate effect.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "none"
+ }
+}

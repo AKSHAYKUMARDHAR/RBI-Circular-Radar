@@ -1,0 +1,39 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13770",
+ "sha256": "3ff164fb163bd9bac9062697d781720c41da80cea8467b54fd455abd3565c199",
+ "pages_shown": [
+  1
+ ],
+ "usage": {
+  "input_tokens": 1904,
+  "output_tokens": 253
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "authorised_dealers",
+    "quote": "Attention of Authorised Persons is drawn to the Order of the Hon’ble Supreme Court",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Undertake appropriate measures to ensure strict compliance with the Supreme Court Order.",
+  "action_quote": "Authorised Persons are hereby directed to undertake appropriate measures to ensure strict compliance with the above Supreme Court Order.",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-11-30",
+   "quote": "November 30, 2026",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Master Direction – Money Changing Activities"
+ }
+}
