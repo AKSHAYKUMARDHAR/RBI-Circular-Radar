@@ -1,6 +1,229 @@
 {
  "notifications": [
   {
+   "id": 13779,
+   "rbi_no": null,
+   "date": "2026-12-04",
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF",
+   "pages": 32,
+   "sha256": "0b97c2a3b7a0bdeec6e4398dcd934ab252eafb0c30774baa9e974dc42774eb3c",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Authorised banks and market participants must comply with investment channels, operational guidelines, and reporting obligations for non-resident investments in debt instruments.",
+   "action_evidence": {
+    "page": 10,
+    "quote": "AD Category – I banks shall: (1) open separate security accounts for SRVA holders for holding all their investments in Central Government Securities"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+     "source": "both",
+     "type": "other",
+     "label": "Others addressed (market participants, agencies, the public)"
+    },
+    {
+     "status": "verified",
+     "page": 11,
+     "quote": "The primary responsibility of complying with all applicable regulations / directions for investments in debt instruments by individual PROIs, including NRIs and OCIs, shall lie with the PROIs and the AD Category-I banks, through which such investments are being made.",
+     "source": "model",
+     "type": "authorised_dealers",
+     "label": "Authorised dealers and money changers"
+    },
+    {
+     "status": "check",
+     "page": 10,
+     "quote": "The primary responsibility of complying with all applicable limits / conditions for such investment shall lie with the SRVA holders and the AD Category – I banks where these accounts are maintained.",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-04",
+    "status": "verified",
+    "page": 2,
+    "quote": "These Directions shall be applicable with immediate effect",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-04T16:14:07Z"
+  },
+  {
+   "id": 13778,
+   "rbi_no": "RBI/2026-27/325",
+   "date": "2026-12-04",
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF",
+   "pages": 3,
+   "sha256": "d1dd8e44ab0f110eaaa9ccb000a83654f074b701d0e683129eaaf6767ec47f69",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Authorised Dealer Category-I banks must bring the new non-resident investment directions to the notice of their constituents.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "AD Category-I banks may bring the contents of these directions to the notice of their constituents."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+     "source": "rules",
+     "type": "other",
+     "label": "Others addressed (market participants, agencies, the public)"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "To, All Authorised Persons",
+     "source": "both",
+     "type": "authorised_dealers",
+     "label": "Authorised dealers and money changers"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-04",
+    "status": "verified",
+    "page": 3,
+    "quote": "shall come into effect immediately",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "not_applicable",
+    "source": "model"
+   },
+   "amends": "Master Direction - Reserve Bank of India (Non- resident Investment in Debt Instruments) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-04T16:13:44Z"
+  },
+  {
+   "id": 13777,
+   "rbi_no": "RBI/2026-27/324",
+   "date": "2026-12-04",
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT324A4E0A99BE8F2472B8C90FF984DAF6B59.PDF",
+   "pages": 1,
+   "sha256": "a2e38963089c62ddee91f2373a2a00c321ab040b38d7115962b4689fef997d51",
+   "kind": "rates_operational",
+   "action_required": "yes",
+   "action": "Note the revised Bank Rate and updated penal interest rates applicable on shortfalls in CRR and SLR requirements.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All banks",
+     "source": "rules",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All banks",
+     "source": "rules",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All banks",
+     "source": "rules",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All banks",
+     "source": "rules",
+     "type": "regional_rural_banks",
+     "label": "Regional rural banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All banks",
+     "source": "rules",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All banks",
+     "source": "rules",
+     "type": "payments_banks",
+     "label": "Payments banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All banks",
+     "source": "rules",
+     "type": "local_area_banks",
+     "label": "Local area banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-04",
+    "status": "verified",
+    "page": 1,
+    "quote": "25 per cent with immediate effect",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "DoR.RET.REC.239/12.01.001/2026-27",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-04T16:13:40Z"
+  },
+  {
    "id": 13776,
    "rbi_no": "RBI/2026-27/323",
    "date": "2026-12-04",
@@ -5064,7 +5287,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-12-04T07:22:13Z",
+ "generated_at": "2026-12-04T16:14:07Z",
  "entity_types": [
   {
    "type": "commercial_banks",

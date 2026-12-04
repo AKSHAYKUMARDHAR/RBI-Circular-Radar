@@ -1,0 +1,69 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13777",
+ "sha256": "a2e38963089c62ddee91f2373a2a00c321ab040b38d7115962b4689fef997d51",
+ "pages_shown": [
+  1
+ ],
+ "usage": {
+  "input_tokens": 1805,
+  "output_tokens": 513
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "All banks,",
+    "page": 1
+   },
+   {
+    "entity_type": "small_finance_banks",
+    "quote": "All banks,",
+    "page": 1
+   },
+   {
+    "entity_type": "payments_banks",
+    "quote": "All banks,",
+    "page": 1
+   },
+   {
+    "entity_type": "regional_rural_banks",
+    "quote": "All banks,",
+    "page": 1
+   },
+   {
+    "entity_type": "local_area_banks",
+    "quote": "All banks,",
+    "page": 1
+   },
+   {
+    "entity_type": "urban_coop_banks",
+    "quote": "All banks,",
+    "page": 1
+   },
+   {
+    "entity_type": "rural_coop_banks",
+    "quote": "All banks,",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Note the revised Bank Rate and updated penal interest rates applicable on shortfalls in CRR and SLR requirements.",
+  "action_quote": "the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect.",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-04",
+   "quote": "the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "DoR.RET.REC.239/12.01.001/2026-27"
+ }
+}

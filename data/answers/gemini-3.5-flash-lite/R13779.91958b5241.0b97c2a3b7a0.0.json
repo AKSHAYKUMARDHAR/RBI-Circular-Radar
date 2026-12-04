@@ -1,0 +1,66 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13779",
+ "sha256": "0b97c2a3b7a0bdeec6e4398dcd934ab252eafb0c30774baa9e974dc42774eb3c",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  5,
+  7,
+  8,
+  9,
+  10,
+  11,
+  14,
+  16,
+  17,
+  18,
+  21,
+  24,
+  25,
+  27,
+  29
+ ],
+ "usage": {
+  "input_tokens": 8548,
+  "output_tokens": 416
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "The primary responsibility of complying with all applicable limits / conditions for such investment shall lie with the SRVA holders and the AD Category – I banks where these accounts are maintained.",
+    "page": 10
+   },
+   {
+    "entity_type": "authorised_dealers",
+    "quote": "The primary responsibility of complying with all applicable regulations / directions for investments in debt instruments by individual PROIs, including NRIs and OCIs, shall lie with the PROIs and the AD Category-I banks, through which such investments are being made.",
+    "page": 11
+   },
+   {
+    "entity_type": "other",
+    "quote": "These Directions shall be applicable to investments in debt instruments undertaken by Persons Resident Outside India (PROIs).",
+    "page": 2
+   }
+  ],
+  "kind": "new_direction",
+  "action_required": "yes",
+  "action": "Authorised banks and market participants must comply with investment channels, operational guidelines, and reporting obligations for non-resident investments in debt instruments.",
+  "action_quote": "AD Category – I banks shall: (1) open separate security accounts for SRVA holders for holding all their investments in Central Government Securities",
+  "action_page": 10,
+  "effective_date": {
+   "date": "2026-12-04",
+   "quote": "These Directions shall be applicable with immediate effect.",
+   "page": 2
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "none"
+ }
+}

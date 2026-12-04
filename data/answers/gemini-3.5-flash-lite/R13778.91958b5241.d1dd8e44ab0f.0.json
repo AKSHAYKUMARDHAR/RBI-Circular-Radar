@@ -1,0 +1,46 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13778",
+ "sha256": "d1dd8e44ab0f110eaaa9ccb000a83654f074b701d0e683129eaaf6767ec47f69",
+ "pages_shown": [
+  1,
+  2,
+  3
+ ],
+ "usage": {
+  "input_tokens": 2401,
+  "output_tokens": 367
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "authorised_dealers",
+    "quote": "Attention of Authorised Dealer Category-I (AD Category-I) banks is also invited to the Foreign Exchange Management",
+    "page": 1
+   },
+   {
+    "entity_type": "other",
+    "quote": "Please refer to paragraph 3 of the Statement on Developmental and Regulatory Policies announced as part of the Bi-monthly Monetary Policy Statement for 2026-27 dated December 04, 2026, regarding rationalisation of foreign investment in debt instruments.",
+    "page": 1
+   }
+  ],
+  "kind": "new_direction",
+  "action_required": "yes",
+  "action": "Authorised Dealer Category-I banks must bring the new non-resident investment directions to the notice of their constituents.",
+  "action_quote": "AD Category-I banks may bring the contents of these directions to the notice of their constituents.",
+  "action_page": 3,
+  "effective_date": {
+   "date": "2026-12-04",
+   "quote": "The Directions shall come into effect immediately.",
+   "page": 3
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "not_applicable",
+   "page": 1
+  },
+  "amends": "Master Direction - Reserve Bank of India (Non- resident Investment in Debt Instruments) Directions, 2025"
+ }
+}
