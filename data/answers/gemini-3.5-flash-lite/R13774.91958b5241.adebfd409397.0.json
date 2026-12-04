@@ -1,0 +1,41 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13774",
+ "sha256": "adebfd409397f9a617aff0acedbb351cda940fb368a783cc51230039feef61ba",
+ "pages_shown": [
+  1,
+  2,
+  3
+ ],
+ "usage": {
+  "input_tokens": 2231,
+  "output_tokens": 290
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "small_finance_banks",
+    "quote": "To provide clarity to Small Finance Banks aspiring to become a Universal Bank, the guidelines on ‘Voluntary transition of Small Finance Banks to Universal Banks’",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Small finance banks aspiring to transition to universal banks must meet the revised eligibility criteria and submit an application via PRAVAAH.",
+  "action_quote": "The eligible SFB may submit its application for transition to Universal Bank, through PRAVAAH, in the prescribed form",
+  "action_page": 2,
+  "effective_date": {
+   "date": "2026-12-03",
+   "quote": "These Guidelines shall come into force with immediate effect.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Universal Banks – Licensing) Guidelines, 2025"
+ }
+}

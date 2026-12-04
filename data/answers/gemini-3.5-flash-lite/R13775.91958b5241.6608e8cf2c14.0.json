@@ -1,0 +1,39 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13775",
+ "sha256": "6608e8cf2c141bd2c3a69cf5974f9f556321783b6ab8ad78ef88a84e9fefc930",
+ "pages_shown": [
+  1
+ ],
+ "usage": {
+  "input_tokens": 1717,
+  "output_tokens": 271
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "other",
+    "quote": "All Liquidity Adjustment Facility (LAF) participants",
+    "page": 1
+   }
+  ],
+  "kind": "rates_operational",
+  "action_required": "yes",
+  "action": "Take note of the increased policy repo rate and adjusted SDF and MSF rates under the LAF scheme.",
+  "action_quote": "it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liquidity Adjustment Facility (LAF) by 50 basis points from 5.50 per cent to 6.00 per cent with immediate effect.",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-04",
+   "quote": "with immediate effect.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "none"
+ }
+}

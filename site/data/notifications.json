@@ -1,6 +1,211 @@
 {
  "notifications": [
   {
+   "id": 13776,
+   "rbi_no": "RBI/2026-27/323",
+   "date": "2026-12-04",
+   "title": "Standing Liquidity Facility for Primary Dealers",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT32366A794858143490B99E794EA3D85A239.PDF",
+   "pages": 1,
+   "sha256": "6c8f9ec4667391d8856ccc4da3c5b15223340937d1a05b54de6d0f8a5520780b",
+   "kind": "rates_operational",
+   "action_required": "yes",
+   "action": "Note the revised Standing Liquidity Facility rate of 6.00 per cent applicable immediately.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "Accordingly, the Standing Liquidity Facility provided to Primary Dealers (PDs) (collateralised liquidity support) from the Reserve Bank would be available at the revised repo rate of 6.00 per cent with immediate effect."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All Primary Dealers, Standing Liquidity Facility for Primary Dealers",
+     "source": "model",
+     "type": "primary_dealers",
+     "label": "Primary dealers"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-04",
+    "status": "verified",
+    "page": 1,
+    "quote": "00 per cent with immediate effect",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-04T07:22:13Z"
+  },
+  {
+   "id": 13775,
+   "rbi_no": "RBI/2026-27/322",
+   "date": "2026-12-04",
+   "title": "Liquidity Adjustment Facility- Change in rates",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT322F91B07DBE0674CE7966FC8FB121BC8ED.PDF",
+   "pages": 1,
+   "sha256": "6608e8cf2c141bd2c3a69cf5974f9f556321783b6ab8ad78ef88a84e9fefc930",
+   "kind": "rates_operational",
+   "action_required": "yes",
+   "action": "Take note of the increased policy repo rate and adjusted SDF and MSF rates under the LAF scheme.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liquidity Adjustment Facility (LAF) by 50 basis points from 5.50 per cent to 6.00 per cent with immediate effect."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All Liquidity Adjustment Facility (LAF) participants",
+     "source": "both",
+     "type": "other",
+     "label": "Others addressed (market participants, agencies, the public)"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-04",
+    "status": "verified",
+    "page": 1,
+    "quote": "00 per cent with immediate effect",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-04T07:22:07Z"
+  },
+  {
+   "id": 13774,
+   "rbi_no": "RBI/DOR/2026-27/321",
+   "date": "2026-12-03",
+   "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF",
+   "pages": 3,
+   "sha256": "adebfd409397f9a617aff0acedbb351cda940fb368a783cc51230039feef61ba",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Small finance banks aspiring to transition to universal banks must meet the revised eligibility criteria and submit an application via PRAVAAH.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "The eligible SFB may submit its application for transition to Universal Bank, through PRAVAAH, in the prescribed form"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "To provide clarity to Small Finance Banks aspiring to become a Universal Bank, the guidelines on ‘Voluntary transition of Small Finance Banks to Universal Banks’",
+     "source": "model",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-03",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into force with immediate effect",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Universal Banks – Licensing) Guidelines, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-04T07:21:56Z"
+  },
+  {
+   "id": 13773,
+   "rbi_no": "RBI/2026-27/320",
+   "date": "2026-12-03",
+   "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF",
+   "pages": 12,
+   "sha256": "16c24575c08ab84511114f0bb03572d5a55946592d96900d2c146ab0aa155a12",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Authorised Dealers must maintain a Foreign Exchange Risk Reserve (FERR) for eligible derivative contracts, report it daily via CIMS, and comply with updated hedging and NOP-INR position limits.",
+   "action_evidence": null,
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "To, All Authorised Dealers",
+     "source": "both",
+     "type": "authorised_dealers",
+     "label": "Authorised dealers and money changers"
+    }
+   ],
+   "effective_date": {
+    "status": "check",
+    "page": 2,
+    "quote": "The above provisions shall apply to contracts undertaken after the date of this Circular.",
+    "note": "model read 2026-12-03 but its quote doesn't show it"
+   },
+   "comply_by": [
+    {
+     "value": "2026-12-03",
+     "status": "check",
+     "page": 9,
+     "quote": "However, the FERR maintained for foreign exchange derivative transactions undertaken on or before December 03, 2026 shall continue to be maintained till the termination of suc",
+     "note": "found by the rules only; read the clause before relying on it",
+     "source": "rules"
+    }
+   ],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Master Direction - Risk Management and Inter-Bank Dealings dated July 05, 2016",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-04T07:21:50Z"
+  },
+  {
    "id": 13772,
    "rbi_no": "RBI/DOR/2026-27/319",
    "date": "2026-11-30",
@@ -4859,7 +5064,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-11-30T22:43:40Z",
+ "generated_at": "2026-12-04T07:22:13Z",
  "entity_types": [
   {
    "type": "commercial_banks",

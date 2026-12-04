@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13773",
+ "sha256": "16c24575c08ab84511114f0bb03572d5a55946592d96900d2c146ab0aa155a12",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "usage": {
+  "input_tokens": 4980,
+  "output_tokens": 291
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "authorised_dealers",
+    "quote": "To, All Authorised Dealers",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Authorised Dealers must maintain a Foreign Exchange Risk Reserve (FERR) for eligible derivative contracts, report it daily via CIMS, and comply with updated hedging and NOP-INR position limits.",
+  "action_quote": "Authorised Dealers shall maintain FERR against all foreign exchange derivative contracts involving INR, undertaken with the users to hedge current account transactions",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-03",
+   "quote": "The above provisions shall apply to contracts undertaken after the date of this Circular.",
+   "page": 2
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Master Direction - Risk Management and Inter-Bank Dealings dated July 05, 2016"
+ }
+}

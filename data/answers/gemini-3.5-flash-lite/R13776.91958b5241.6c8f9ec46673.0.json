@@ -1,0 +1,39 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13776",
+ "sha256": "6c8f9ec4667391d8856ccc4da3c5b15223340937d1a05b54de6d0f8a5520780b",
+ "pages_shown": [
+  1
+ ],
+ "usage": {
+  "input_tokens": 1767,
+  "output_tokens": 265
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "primary_dealers",
+    "quote": "All Primary Dealers, Standing Liquidity Facility for Primary Dealers",
+    "page": 1
+   }
+  ],
+  "kind": "rates_operational",
+  "action_required": "yes",
+  "action": "Note the revised Standing Liquidity Facility rate of 6.00 per cent applicable immediately.",
+  "action_quote": "Accordingly, the Standing Liquidity Facility provided to Primary Dealers (PDs) (collateralised liquidity support) from the Reserve Bank would be available at the revised repo rate of 6.00 per cent with immediate effect.",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-04",
+   "quote": "with immediate effect.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "none"
+ }
+}
