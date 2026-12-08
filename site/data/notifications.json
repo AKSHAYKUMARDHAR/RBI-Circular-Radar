@@ -1,6 +1,55 @@
 {
  "notifications": [
   {
+   "id": 13780,
+   "rbi_no": null,
+   "date": "2026-12-04",
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA39650812202634A163EDD7A049878618D09B497B08CD.PDF",
+   "pages": 3,
+   "sha256": "d5f7ef17cbf313db9be1df3a99cb3506381289993ae8f4ff3a70afbd81724efa",
+   "kind": "amendment",
+   "action_required": "no",
+   "action": "No action is required by regulated entities as these amendments outline investment permissions for non-resident individuals.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "An individual person resident outside India including an NRI/OCI may, without limit, purchase any of the instruments permitted to be purchased by an FPI"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Permission to individual persons resident outside India including Non- resident Indians (NRIs) and Overseas Citizens of India (OCIs) - Repatriation basis",
+     "source": "model",
+     "type": "other",
+     "label": "Others addressed (market participants, agencies, the public)"
+    }
+   ],
+   "effective_date": {
+    "status": "check",
+    "page": 1,
+    "quote": "They shall come into force with effect from the date of their publication in the Official Gazette.",
+    "note": "model read 2026-12-04 but its quote doesn't show it"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Foreign Exchange Management (Debt Instruments) Regulations, 2019",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-08T08:05:25Z"
+  },
+  {
    "id": 13779,
    "rbi_no": null,
    "date": "2026-12-04",
@@ -5287,7 +5336,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-12-04T16:14:07Z",
+ "generated_at": "2026-12-08T08:05:25Z",
  "entity_types": [
   {
    "type": "commercial_banks",

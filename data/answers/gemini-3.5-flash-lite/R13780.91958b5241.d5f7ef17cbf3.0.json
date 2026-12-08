@@ -1,0 +1,41 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13780",
+ "sha256": "d5f7ef17cbf313db9be1df3a99cb3506381289993ae8f4ff3a70afbd81724efa",
+ "pages_shown": [
+  1,
+  2,
+  3
+ ],
+ "usage": {
+  "input_tokens": 2600,
+  "output_tokens": 291
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "other",
+    "quote": "Permission to individual persons resident outside India including Non- resident Indians (NRIs) and Overseas Citizens of India (OCIs) - Repatriation basis",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "no",
+  "action": "No action is required by regulated entities as these amendments outline investment permissions for non-resident individuals.",
+  "action_quote": "An individual person resident outside India including an NRI/OCI may, without limit, purchase any of the instruments permitted to be purchased by an FPI",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-04",
+   "quote": "They shall come into force with effect from the date of their publication in the Official Gazette.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Foreign Exchange Management (Debt Instruments) Regulations, 2019"
+ }
+}
