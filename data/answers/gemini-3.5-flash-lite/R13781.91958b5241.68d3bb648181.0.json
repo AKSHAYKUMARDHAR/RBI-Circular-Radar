@@ -1,0 +1,39 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13781",
+ "sha256": "68d3bb64818125b7acb86e548ab0dd645522c406f7b3f8999527874391892844",
+ "pages_shown": [
+  1
+ ],
+ "usage": {
+  "input_tokens": 1926,
+  "output_tokens": 274
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "The Chairman / Managing Director & Chief Executive Officer Lead Bank concerned",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Punjab National Bank and Canara Bank must note the modification of Lead Bank responsibility for North East Delhi.",
+  "action_quote": "the Lead Bank responsibility in respect of the district of North East Delhi stands modified as below",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-09",
+   "quote": "December 9, 2026",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "FIDD.CO.LBS.BC.No.12/02.08.001/2026-27"
+ }
+}
