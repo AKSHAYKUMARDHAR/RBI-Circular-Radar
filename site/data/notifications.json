@@ -1,6 +1,214 @@
 {
  "notifications": [
   {
+   "id": 13785,
+   "rbi_no": "RBI/2026-27/330",
+   "date": "2026-12-10",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT33054781AB2DA364A8198E16206650AB4B6.PDF",
+   "pages": 1,
+   "sha256": "07b67f7fc55c48ceacbe3a64aca1798dbadaff08f438aa233eb3e1b33af36c43",
+   "kind": "withdrawal",
+   "action_required": "no",
+   "action": "No action is required as this notification repeals earlier directions.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "hereby repeals Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2025"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+     "source": "both",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "with effect from April 1, 2027.",
+    "source": "model"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-11T00:57:52Z"
+  },
+  {
+   "id": 13784,
+   "rbi_no": "RBI/2026-27/329",
+   "date": "2026-12-10",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT329E1015F4D342F43D09C7E4F795F90AFDC.PDF",
+   "pages": 3,
+   "sha256": "5a5537bb17223a10f1057d4d0d5259abc5e3a41278c7eb8fa02545a47c292c82",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Update housing loan policies, tenors, moratoriums, and repair loan limits for rural co-operative banks.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The Amendment Directions modifies the Directions as under: 3(1) In ‘Chapter VI – Housing Loan’ of the Directions, the following modifications shall be effected"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) Directions, 2025",
+     "source": "both",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 3,
+    "quote": "shall come into force from April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-11T00:57:44Z"
+  },
+  {
+   "id": 13783,
+   "rbi_no": "RBI/2026-27/328",
+   "date": "2026-12-10",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF",
+   "pages": 10,
+   "sha256": "d0df518b2bd3dc2f63600e2c423c0720e5b72d57d403719f466922029ef9a421",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Rural cooperative banks must adopt a board-approved concentration risk policy, comply with core/non-core exposure limits, set sectoral limits, and align existing exposures within prescribed timeframes.",
+   "action_evidence": {
+    "page": 6,
+    "quote": "A RCB shall put in place a comprehensive Board-approved policy, which shall include inter- alia the aspects specified below"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+     "source": "both",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 3,
+    "quote": "shall come into effect on April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [
+    {
+     "value": "2030-04-01",
+     "status": "check",
+     "page": 9,
+     "quote": "not exceed three years from the date of applicability of these Directions, in consultation with the borrower.",
+     "what": "Rationalise cash credit or revolving facilities to meet the prescribed exposure limit."
+    }
+   ],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-11T00:57:35Z"
+  },
+  {
+   "id": 13782,
+   "rbi_no": null,
+   "date": "2026-12-10",
+   "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3279A4EF3511E8347C38CEDAB3E2650DB1A.PDF",
+   "pages": 38,
+   "sha256": "bba31065791f18244c41aa2017e470210f1c2ca9031330c911956f1aa150b6bb",
+   "kind": "new_direction",
+   "action_required": "no",
+   "action": "The guidance is voluntary and non-prescriptive; entities may use it to develop, strengthen, or refine their AI governance and risk management frameworks.",
+   "action_evidence": {
+    "page": 4,
+    "quote": "The Guidance will serve as a voluntary and non-prescriptive reference and practical resource for Entities involved in the development, provision, deployment, integration and use of AI in financial services."
+   },
+   "applies_to": [
+    {
+     "status": "check",
+     "page": 5,
+     "quote": "This Guidance applies irrespective of the underlying AI technique or architecture and includes, inter alia, statistical and traditional machine learning models; deep learning and neural-network based systems; natural language processing and computer vision systems; generative AI; foundation and frontier models; retrieval-augmented AI systems; and autonomous or agentic AI systems.",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "other",
+     "label": "Others addressed (market participants, agencies, the public)"
+    }
+   ],
+   "effective_date": {
+    "value": "not_stated",
+    "status": "not_stated",
+    "page": 1,
+    "quote": "not_stated",
+    "source": "model"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 8,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-11T00:57:29Z"
+  },
+  {
    "id": 13781,
    "rbi_no": "RBI/2026-27/326",
    "date": "2026-12-09",
@@ -5386,7 +5594,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-12-10T07:54:51Z",
+ "generated_at": "2026-12-11T00:57:52Z",
  "entity_types": [
   {
    "type": "commercial_banks",

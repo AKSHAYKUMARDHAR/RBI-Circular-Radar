@@ -1,0 +1,41 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13784",
+ "sha256": "5a5537bb17223a10f1057d4d0d5259abc5e3a41278c7eb8fa02545a47c292c82",
+ "pages_shown": [
+  1,
+  2,
+  3
+ ],
+ "usage": {
+  "input_tokens": 2518,
+  "output_tokens": 302
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "rural_coop_banks",
+    "quote": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Update housing loan policies, tenors, moratoriums, and repair loan limits for rural co-operative banks.",
+  "action_quote": "The Amendment Directions modifies the Directions as under: 3(1) In ‘Chapter VI – Housing Loan’ of the Directions, the following modifications shall be effected",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2027-04-01",
+   "quote": "The above amendments shall come into force from April 1, 2027.",
+   "page": 3
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) Directions, 2025"
+ }
+}

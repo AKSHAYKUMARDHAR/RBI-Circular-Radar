@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13782",
+ "sha256": "bba31065791f18244c41aa2017e470210f1c2ca9031330c911956f1aa150b6bb",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  11,
+  12,
+  13,
+  17,
+  20,
+  22,
+  25,
+  26,
+  30,
+  31,
+  32,
+  36
+ ],
+ "usage": {
+  "input_tokens": 8986,
+  "output_tokens": 306
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "other",
+    "quote": "This Guidance applies irrespective of the underlying AI technique or architecture and includes, inter alia, statistical and traditional machine learning models; deep learning and neural-network based systems; natural language processing and computer vision systems; generative AI; foundation and frontier models; retrieval-augmented AI systems; and autonomous or agentic AI systems.",
+    "page": 5
+   }
+  ],
+  "kind": "new_direction",
+  "action_required": "no",
+  "action": "The guidance is voluntary and non-prescriptive; entities may use it to develop, strengthen, or refine their AI governance and risk management frameworks.",
+  "action_quote": "The Guidance will serve as a voluntary and non-prescriptive reference and practical resource for Entities involved in the development, provision, deployment, integration and use of AI in financial services.",
+  "action_page": 4,
+  "effective_date": {
+   "date": "not_stated",
+   "quote": "not_stated",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 8
+  },
+  "amends": "none"
+ }
+}
