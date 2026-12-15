@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13787",
+ "sha256": "155432b2f954a845cd3aa4d3a7ca8be59a6b645502b444bd97093bb80c608825",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "usage": {
+  "input_tokens": 9089,
+  "output_tokens": 306
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Banks must align existing Business Facilitator/Correspondent arrangements with the new BC-BO or BC-BT operating structures by April 1, 2027.",
+  "action_quote": "Banks shall ensure that any BC arrangements existing prior to April 01, 2027, are aligned with one of the structures in these Directions.",
+  "action_page": 9,
+  "effective_date": {
+   "date": "2027-04-01",
+   "quote": "The Amendment Directions shall come into effect from April 01, 2027.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Commercial Banks – Branch Authorisation) Directions, 2025"
+ }
+}

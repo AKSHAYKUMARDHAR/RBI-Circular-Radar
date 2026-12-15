@@ -1,0 +1,39 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13786",
+ "sha256": "8809a96545845e56b842e146f0ee89141d32de41524c35297e048e93b0b9ad18",
+ "pages_shown": [
+  1
+ ],
+ "usage": {
+  "input_tokens": 1747,
+  "output_tokens": 263
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "authorised_dealers",
+    "quote": "All Authorised Dealer Category-I Banks",
+    "page": 1
+   }
+  ],
+  "kind": "clarification",
+  "action_required": "no",
+  "action": "No action is required as this notification only clarifies the handling of settled FCNR(B) deposits following a depositor's death.",
+  "action_quote": "it is clarified that in the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-15",
+   "quote": "December 15, 2026",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "none"
+ }
+}

@@ -1,6 +1,409 @@
 {
  "notifications": [
   {
+   "id": 13793,
+   "rbi_no": null,
+   "date": "2026-12-15",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT338F7BC73C2361541FDB87391436C79FEDA.PDF",
+   "pages": 11,
+   "sha256": "baa3b541d16b5a3fce49bccf19f749608397cbf8f957b08873c9a3a18bda8865",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Rural Co-operative Banks must establish board-approved policies, conduct due diligence, and comply with operational guidelines when engaging Business Correspondents.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "On a review, it has been decided to permit Rural Co-operative Banks to engage Business Correspondents (BCs)."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "rules"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Rural Co-operative Banks – Branch Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-15T15:42:28Z"
+  },
+  {
+   "id": 13792,
+   "rbi_no": null,
+   "date": "2026-12-15",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT337CB3F91778C024521A132CBED8E7A321D.PDF",
+   "pages": 11,
+   "sha256": "33b66c3296b25e0ddef2948147f9ac79bb06044cd79e312b523216ab0087f66b",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Urban co-operative banks must comply with revised guidelines for engaging business correspondents, including due diligence, training, contracts, and operational controls.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Branch Authorisation) Amendment Directions, 2026."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Urban Co-operative Banks – Branch Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-15T15:42:18Z"
+  },
+  {
+   "id": 13791,
+   "rbi_no": null,
+   "date": "2026-12-15",
+   "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT336CAB98C5273A24B73B4F00F006B48D178.PDF",
+   "pages": 17,
+   "sha256": "1cb72de34db187d5a65442268cf063d5ca1a7cacf3bd17d4b87128208d67f8e4",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Align existing Business Facilitator and Business Correspondent arrangements with the new operating structures and comply with updated branch and BC guidelines by April 1, 2027.",
+   "action_evidence": {
+    "page": 5,
+    "quote": "Banks shall take necessary steps to ensure that their existing BF arrangements are, upon commencement of the Amendment Directions, either transitioned to the BC framework and aligned with the two prescribed operating structures"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "regional_rural_banks",
+     "label": "Regional rural banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 0,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Regional Rural Banks – Branch Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-15T15:41:42Z"
+  },
+  {
+   "id": 13790,
+   "rbi_no": null,
+   "date": "2026-12-15",
+   "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT335792B32A0EABB44EEB2586D3A84F1C3D2.PDF",
+   "pages": 17,
+   "sha256": "b0600cdc22462591414e3d88934ec64e722e506e187070f96c120b5ea4e1dc54",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Local Area Banks must align existing Business Facilitator/Correspondent arrangements with new operating structures, update portal details, and comply with revised governance rules.",
+   "action_evidence": {
+    "page": 5,
+    "quote": "Banks shall take necessary steps to ensure that their existing BF arrangements are, upon commencement of the Amendment Directions, either transitioned to the BC framework and aligned with the two prescribed operating structures"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "local_area_banks",
+     "label": "Local area banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Local Area Banks – Branch Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-15T15:41:23Z"
+  },
+  {
+   "id": 13789,
+   "rbi_no": null,
+   "date": "2026-12-15",
+   "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT334F9D3BC511F3240C0B71D0F6414487C88.PDF",
+   "pages": 16,
+   "sha256": "d891a2bc48e676affc61dad1609d0186301a92a3e044d96cd816a9231803d7eb",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Payments banks must align existing business correspondent and facilitator arrangements with prescribed operating structures, update portals, and comply with enhanced due diligence, training, and operational requirements.",
+   "action_evidence": {
+    "page": 5,
+    "quote": "Banks shall take necessary steps to ensure that their existing BF arrangements are, upon commencement of the Amendment Directions, either transitioned to the BC framework and aligned with the two prescribed operating structures"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "payments_banks",
+     "label": "Payments banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [
+    {
+     "value": "2027-12-15",
+     "status": "check",
+     "page": 13,
+     "quote": "Those BCs / BC sub-agents who are operating BC-BT may possess Basic BC Certification of IIBF or may complete the requisite virtual/physical basic pre-certification training module... within nine months of start of operations.",
+     "what": "Complete basic pre-certification training or certification for BC-BT operators within nine months of starting operations."
+    }
+   ],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Payments Banks – Branch Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-15T15:41:19Z"
+  },
+  {
+   "id": 13788,
+   "rbi_no": null,
+   "date": "2026-12-15",
+   "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT333C34BBF359D6D48B1B01A0522F67109A2.PDF",
+   "pages": 18,
+   "sha256": "633ae9b7d4b4de78b9be03a67b5d8d159ea70131d325f8bd55e3ff5ce94b3a41",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Align existing Business Facilitator/Correspondent arrangements with the new BC-BO or BC-BT structures and comply with updated operational, training, and reporting norms.",
+   "action_evidence": {
+    "page": 6,
+    "quote": "Banks shall take necessary steps to ensure that their existing BF arrangements are, upon commencement of the Amendment Directions, either transitioned to the BC framework and aligned with the two prescribed operating structures"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Small Finance Banks – Branch Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-15T15:40:59Z"
+  },
+  {
+   "id": 13787,
+   "rbi_no": null,
+   "date": "2026-12-15",
+   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT332F003D4B21F114CF0BC27BB7662F7B173.PDF",
+   "pages": 18,
+   "sha256": "155432b2f954a845cd3aa4d3a7ca8be59a6b645502b444bd97093bb80c608825",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Banks must align existing Business Facilitator/Correspondent arrangements with the new BC-BO or BC-BT operating structures by April 1, 2027.",
+   "action_evidence": {
+    "page": 9,
+    "quote": "Banks shall ensure that any BC arrangements existing prior to April 01, 2027, are aligned with one of the structures in these Directions."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 01, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Commercial Banks – Branch Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-15T15:40:37Z"
+  },
+  {
+   "id": 13786,
+   "rbi_no": "RBI/2026-27/331",
+   "date": "2026-12-15",
+   "title": "Swap Facility for FCNR (B) Deposits",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3313723A4DBBEFB4284991E7973FA57269F.PDF",
+   "pages": 1,
+   "sha256": "8809a96545845e56b842e146f0ee89141d32de41524c35297e048e93b0b9ad18",
+   "kind": "rates_operational",
+   "action_required": "no",
+   "action": "No action is required as this notification only clarifies the handling of settled FCNR(B) deposits following a depositor's death.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "it is clarified that in the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "All Authorised Dealer Category-I Banks",
+     "source": "both",
+     "type": "authorised_dealers",
+     "label": "Authorised dealers and money changers"
+    }
+   ],
+   "effective_date": {
+    "status": "check",
+    "page": 1,
+    "quote": "December 15, 2026",
+    "note": "model read 2026-12-15 but its quote doesn't show it"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-15T15:40:24Z"
+  },
+  {
    "id": 13785,
    "rbi_no": "RBI/2026-27/330",
    "date": "2026-12-10",
@@ -5594,7 +5997,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-12-11T00:57:52Z",
+ "generated_at": "2026-12-15T15:42:28Z",
  "entity_types": [
   {
    "type": "commercial_banks",

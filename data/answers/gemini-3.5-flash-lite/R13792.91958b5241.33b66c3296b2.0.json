@@ -1,0 +1,49 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13792",
+ "sha256": "33b66c3296b25e0ddef2948147f9ac79bb06044cd79e312b523216ab0087f66b",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "usage": {
+  "input_tokens": 5803,
+  "output_tokens": 304
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "urban_coop_banks",
+    "quote": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Urban co-operative banks must comply with revised guidelines for engaging business correspondents, including due diligence, training, contracts, and operational controls.",
+  "action_quote": "These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Branch Authorisation) Amendment Directions, 2026.",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2027-04-01",
+   "quote": "The above amendments shall come into effect from April 01, 2027.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Urban Co-operative Banks – Branch Authorisation) Directions, 2025"
+ }
+}

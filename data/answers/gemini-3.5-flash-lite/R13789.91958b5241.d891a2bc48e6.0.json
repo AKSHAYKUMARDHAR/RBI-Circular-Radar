@@ -1,0 +1,67 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13789",
+ "sha256": "d891a2bc48e676affc61dad1609d0186301a92a3e044d96cd816a9231803d7eb",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "usage": {
+  "input_tokens": 8019,
+  "output_tokens": 517
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "payments_banks",
+    "quote": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Payments banks must align existing business correspondent and facilitator arrangements with prescribed operating structures, update portals, and comply with enhanced due diligence, training, and operational requirements.",
+  "action_quote": "Banks shall take necessary steps to ensure that their existing BF arrangements are, upon commencement of the Amendment Directions, either transitioned to the BC framework and aligned with the two prescribed operating structures",
+  "action_page": 5,
+  "effective_date": {
+   "date": "2027-04-01",
+   "quote": "The Amendment Directions shall come into effect from April 01, 2027.",
+   "page": 1
+  },
+  "comply_by": [
+   {
+    "date": "2027-12-15",
+    "quote": "Individual BCs and BC sub-agents operating BC-BO must possess/obtain Advanced BC Certification of Indian Institute of Banking & Finance (IIBF) within nine months of the start of operations.",
+    "page": 13,
+    "what": "Obtain Advanced BC Certification for BC-BO operators within nine months of starting operations."
+   },
+   {
+    "date": "2027-12-15",
+    "quote": "Those BCs / BC sub-agents who are operating BC-BT may possess Basic BC Certification of IIBF or may complete the requisite virtual/physical basic pre-certification training module... within nine months of start of operations.",
+    "page": 13,
+    "what": "Complete basic pre-certification training or certification for BC-BT operators within nine months of starting operations."
+   }
+  ],
+  "comments_by": {
+   "date": "none",
+   "quote": "",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Payments Banks – Branch Authorisation) Directions, 2025"
+ }
+}
