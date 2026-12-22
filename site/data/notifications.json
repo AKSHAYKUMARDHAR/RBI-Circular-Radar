@@ -1,6 +1,545 @@
 {
  "notifications": [
   {
+   "id": 13805,
+   "rbi_no": "RBI/DOR/2026-27/349",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT349E7A8C99482B84E258D2EE24571C43696.PDF",
+   "pages": 11,
+   "sha256": "1dcc144a47ba6c267dabedabf9be995919c27fbe024af767814cc440ed452dcc",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Establish Compliance and Internal Audit functions headed by a CCO and HIA, adopt supporting policies, and implement risk-based internal audits.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "An ARC shall establish Compliance and Internal Audit Functions, commensurate with its size, complexity and business profile, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "arcs",
+     "label": "Asset reconstruction companies"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect on July 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Asset Reconstruction Companies) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:35:27Z"
+  },
+  {
+   "id": 13804,
+   "rbi_no": "RBI/DOR/2026-27/348",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT348AB7B0DEDA66E43A1AE5FFC8395EABB75.PDF",
+   "pages": 10,
+   "sha256": "e39c7c904e9af2c98d18f701469daa616f1ad5c9ff37a182c500e0010d3e9349",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Establish compliance and internal audit functions headed by a CCO and HIA, adopt policies, and implement risk-based internal audit frameworks.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "A CIC shall establish Compliance and Internal Audit Functions, commensurate with its size, complexity and business profile, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+     "source": "both",
+     "type": "cics",
+     "label": "Credit information companies"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect on July 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Credit Information Companies) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:35:20Z"
+  },
+  {
+   "id": 13803,
+   "rbi_no": "RBI/DOR/2026-27/347",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT347188467BECA904213A4B980B340477B03.PDF",
+   "pages": 13,
+   "sha256": "3c465fefcd9e8cc97e5c6aaa4617d0c048fac764a14a75109154a01b770b35bf",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "NBFCs must establish compliance, internal audit, and risk management functions with independent heads, appropriate policies, and board oversight.",
+   "action_evidence": null,
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "nbfcs",
+     "label": "NBFCs (including HFCs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect on April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 0,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:35:16Z"
+  },
+  {
+   "id": 13802,
+   "rbi_no": "RBI/DOR/2026-27/346",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3468A44592A82154A2C853A25DFEC7CF987.PDF",
+   "pages": 13,
+   "sha256": "e04aac03be78403207fc15591710b27ffdff9ee4ffc987bbbdacc7c59fdae941",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Rural co-operative banks must establish independent control functions for risk management, compliance, and internal audit, and comply with new governance standards.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "An RCB having total assets of ₹5000 crore or above (as per the audited balance sheet as on March 31 of the previous financial year) shall establish Risk Management Function"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect on July 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Rural Co-operative Banks - Governance) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:35:02Z"
+  },
+  {
+   "id": 13801,
+   "rbi_no": "RBI/DOR/2026-27/345",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3451056D7FD5F0C48F08BDE6F863D96300D.PDF",
+   "pages": 13,
+   "sha256": "8cf5914f27aa4a114100cdd028658f2a0f2fd37b0fa0e16f4c1cef651a39893d",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Establish risk management, compliance, and internal audit functions with appointed heads, update internal controls, and submit prior intimations to RBI for key appointments.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "A UCB shall establish Compliance and Internal Audit functions, commensurate with its size, complexity and business profile, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect on April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:34:39Z"
+  },
+  {
+   "id": 13800,
+   "rbi_no": "RBI/DOR/2026-27/344",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT34400E4BA26F9CE4559963FE9D466750B86.PDF",
+   "pages": 12,
+   "sha256": "62954c07db3890085843778ba886411b4225d5c424cab153870b1cc612a62ef7",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "AIFIs must establish risk management, compliance, and internal audit functions headed by a CRO, CCO, and HIA, meeting specific governance and operational standards.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "An AIFI shall establish Risk Management, Compliance and Internal Audit functions, commensurate with its size, complexity and risk / business profile, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+     "source": "both",
+     "type": "aifis",
+     "label": "All-India financial institutions"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-07-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from July 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (All India Financial Institutions – Miscellaneous) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:34:35Z"
+  },
+  {
+   "id": 13799,
+   "rbi_no": "RBI/DOR/2026-27/343",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT34325C705544EE347A8B33E9027A896B9CC.PDF",
+   "pages": 12,
+   "sha256": "bcfda949da1a3491f0a90f3ab080ef8ac35688a72a85f6ff7f39531ce36d7e1b",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Regional rural banks must establish risk management, compliance, and internal audit functions with appointed control heads and adhere to updated governance rules.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "A RRB with asset size ₹5000 crore or above (as per audited balance sheet as on March 31 of the previous financial year) (hereinafter referred to as “the bank) shall establish Risk Management, Compliance and Internal Audit functions"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+     "source": "both",
+     "type": "regional_rural_banks",
+     "label": "Regional rural banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Regional Rural Banks - Governance) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:34:23Z"
+  },
+  {
+   "id": 13798,
+   "rbi_no": "RBI/DOR/2026-27/342",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT342FD48E68AF16347C89E2D7B4C1A3198F6.PDF",
+   "pages": 11,
+   "sha256": "5d879ea0670e5a699a0b4cebd89fa80a2a82d6d343a426e6daadd9ce39798b89",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Local Area Banks must establish compliance and internal audit control functions, adopt relevant policies, and implement Risk-Based Internal Audit frameworks.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "A bank shall establish Risk Management, Compliance and Internal Audit functions, commensurate with its size, complexity and risk / business profile"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "local_area_banks",
+     "label": "Local area banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Local Area Banks - Governance) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:34:18Z"
+  },
+  {
+   "id": 13797,
+   "rbi_no": "RBI/DOR/2026-27/341",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13797&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT341BD7C712911254D179BDF4B36448935E6.PDF",
+   "pages": 12,
+   "sha256": "cdb1b664560ee6c606938b90d242ff2f8df8d962d5a4fa84d7b04e29b236f641",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Establish and oversee strengthened risk management, compliance, and internal audit control functions with designated heads and board committees.",
+   "action_evidence": {
+    "page": 3,
+    "quote": "A bank shall establish Risk Management, Compliance and Internal Audit functions, commensurate with its size, complexity and risk / business profile"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "payments_banks",
+     "label": "Payments banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Payments Banks - Governance) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:33:57Z"
+  },
+  {
+   "id": 13796,
+   "rbi_no": "RBI/DOR/2026-27/340",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3400DB2F9CD822547869102BA4BA06A2326.PDF",
+   "pages": 12,
+   "sha256": "c25f712c5abb2f159dd9d8fce477572019978daa9c6aee1350b999de35b24c0b",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Establish independent Risk Management, Compliance, and Internal Audit functions headed by senior officers, adopt appropriate control policies, and follow prior intimation requirements for key appointments.",
+   "action_evidence": null,
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Small Finance Banks - Governance) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:33:35Z"
+  },
+  {
+   "id": 13795,
+   "rbi_no": "RBI/DOR/2026-27/339",
+   "date": "2026-12-22",
+   "title": "Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13795&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT339220B40EE3A3346808DA9AF3D758AA258.PDF",
+   "pages": 13,
+   "sha256": "16b10f53d0bd7ffc81efa3587905679f0198d3829d48ea5a61669987170b0d03",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Commercial banks must establish risk management, compliance, and internal audit functions headed by senior officers with specific governance standards.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "A bank shall establish Risk Management, Compliance and Internal Audit functions, commensurate with its size, complexity and risk / business profile, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026",
+     "source": "both",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2027-04-01",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into effect from April 1, 2027",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Commercial Banks - Governance) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-22T16:33:30Z"
+  },
+  {
    "id": 13794,
    "rbi_no": null,
    "date": "2026-12-21",
@@ -6064,7 +6603,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-12-21T20:11:22Z",
+ "generated_at": "2026-12-22T16:35:27Z",
  "entity_types": [
   {
    "type": "commercial_banks",

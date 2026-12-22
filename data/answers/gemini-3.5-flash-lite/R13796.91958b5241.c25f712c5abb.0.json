@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13796",
+ "sha256": "c25f712c5abb2f159dd9d8fce477572019978daa9c6aee1350b999de35b24c0b",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "usage": {
+  "input_tokens": 5596,
+  "output_tokens": 321
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "small_finance_banks",
+    "quote": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Establish independent Risk Management, Compliance, and Internal Audit functions headed by senior officers, adopt appropriate control policies, and follow prior intimation requirements for key appointments.",
+  "action_quote": "A bank shall establish Risk Management, Compliance and Internal Audit functions, commensurate with its size, complexity and risk / business profile, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
+  "action_page": 2,
+  "effective_date": {
+   "date": "2027-04-01",
+   "quote": "These Directions shall come into effect from April 1, 2027.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Small Finance Banks - Governance) Directions, 2025"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13804",
+ "sha256": "e39c7c904e9af2c98d18f701469daa616f1ad5c9ff37a182c500e0010d3e9349",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "usage": {
+  "input_tokens": 4754,
+  "output_tokens": 305
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "cics",
+    "quote": "it has been decided to issue directions related to Compliance Function and Internal Audit Function for Credit Information Companies (CICs).",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Establish compliance and internal audit functions headed by a CCO and HIA, adopt policies, and implement risk-based internal audit frameworks.",
+  "action_quote": "A CIC shall establish Compliance and Internal Audit Functions, commensurate with its size, complexity and business profile, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
+  "action_page": 2,
+  "effective_date": {
+   "date": "2027-07-01",
+   "quote": "These Directions shall come into effect on July 1, 2027.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Credit Information Companies) Directions, 2025"
+ }
+}

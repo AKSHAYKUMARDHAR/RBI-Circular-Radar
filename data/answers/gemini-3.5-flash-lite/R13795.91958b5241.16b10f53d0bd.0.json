@@ -1,0 +1,51 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13795",
+ "sha256": "16b10f53d0bd7ffc81efa3587905679f0198d3829d48ea5a61669987170b0d03",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "usage": {
+  "input_tokens": 6381,
+  "output_tokens": 308
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Commercial banks must establish risk management, compliance, and internal audit functions headed by senior officers with specific governance standards.",
+  "action_quote": "A bank shall establish Risk Management, Compliance and Internal Audit functions, commensurate with its size, complexity and risk / business profile, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
+  "action_page": 2,
+  "effective_date": {
+   "date": "2027-04-01",
+   "quote": "(2) These Directions shall come into effect from April 1, 2027.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Commercial Banks - Governance) Directions, 2025"
+ }
+}

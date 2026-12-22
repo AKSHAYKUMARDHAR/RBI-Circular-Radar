@@ -1,0 +1,51 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13802",
+ "sha256": "e04aac03be78403207fc15591710b27ffdff9ee4ffc987bbbdacc7c59fdae941",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "usage": {
+  "input_tokens": 5950,
+  "output_tokens": 308
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "rural_coop_banks",
+    "quote": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Rural co-operative banks must establish independent control functions for risk management, compliance, and internal audit, and comply with new governance standards.",
+  "action_quote": "An RCB having total assets of ₹5000 crore or above (as per the audited balance sheet as on March 31 of the previous financial year) shall establish Risk Management Function",
+  "action_page": 3,
+  "effective_date": {
+   "date": "2027-07-01",
+   "quote": "These Directions shall come into effect on July 1, 2027.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Rural Co-operative Banks - Governance) Directions, 2025"
+ }
+}

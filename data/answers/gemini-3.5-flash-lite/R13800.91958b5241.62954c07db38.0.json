@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13800",
+ "sha256": "62954c07db3890085843778ba886411b4225d5c424cab153870b1cc612a62ef7",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "usage": {
+  "input_tokens": 5642,
+  "output_tokens": 326
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "aifis",
+    "quote": "At present, certain governance requirements applicable to All India Financial Institutions (AIFIs) are part of the respective statutes.",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "AIFIs must establish risk management, compliance, and internal audit functions headed by a CRO, CCO, and HIA, meeting specific governance and operational standards.",
+  "action_quote": "An AIFI shall establish Risk Management, Compliance and Internal Audit functions, commensurate with its size, complexity and risk / business profile, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
+  "action_page": 2,
+  "effective_date": {
+   "date": "2027-07-01",
+   "quote": "These Directions shall come into effect from July 1, 2027.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (All India Financial Institutions – Miscellaneous) Directions, 2025"
+ }
+}
