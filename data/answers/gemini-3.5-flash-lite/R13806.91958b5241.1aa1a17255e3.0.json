@@ -1,0 +1,64 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13806",
+ "sha256": "1aa1a17255e3a135a9eb65162b5a7fbb35b6f686dbea08e7462db8aa3df0ce6b",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  15,
+  16,
+  22,
+  23,
+  25,
+  26,
+  27,
+  28
+ ],
+ "usage": {
+  "input_tokens": 7226,
+  "output_tokens": 369
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "payment_operators",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants.",
+    "page": 2
+   },
+   {
+    "entity_type": "payment_aggregators",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants.",
+    "page": 2
+   },
+   {
+    "entity_type": "ppi_issuers",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants.",
+    "page": 2
+   }
+  ],
+  "kind": "new_direction",
+  "action_required": "yes",
+  "action": "Ensure compliance with operational governance, data storage, outsourcing, dispute resolution, and takeover requirements for payment systems.",
+  "action_quote": "The provisions of these Directions shall be applicable to payment system providers and system participants.",
+  "action_page": 2,
+  "effective_date": {
+   "date": "2026-12-24",
+   "quote": "These Directions shall be called the “Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026” and shall be effective immediately from the date of issuance.",
+   "page": 2
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "none"
+ }
+}

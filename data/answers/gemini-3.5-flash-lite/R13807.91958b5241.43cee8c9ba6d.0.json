@@ -1,0 +1,102 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13807",
+ "sha256": "43cee8c9ba6d2bfb4a0f523b3b304214f473d59314d7500286ee0189f8c0505e",
+ "pages_shown": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "usage": {
+  "input_tokens": 4585,
+  "output_tokens": 1002
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "small_finance_banks",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "payments_banks",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "regional_rural_banks",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "local_area_banks",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "urban_coop_banks",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "rural_coop_banks",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "nbfcs",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "payment_operators",
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+    "page": 2
+   },
+   {
+    "entity_type": "payment_aggregators",
+    "quote": "To ensure transparency in the promotional material, all authorised entities under the PSS Act, 2007, including those which use specific brand names for their products like e-wallets, smart cards, White Label ATMs (WLAs), etc., shall comply with the following:",
+    "page": 7
+   },
+   {
+    "entity_type": "ppi_issuers",
+    "quote": "To ensure transparency in the promotional material, all authorised entities under the PSS Act, 2007, including those which use specific brand names for their products like e-wallets, smart cards, White Label ATMs (WLAs), etc., shall comply with the following:",
+    "page": 7
+   },
+   {
+    "entity_type": "other",
+    "quote": "In addition to the above channels, in case of mobile phone-based systems like Unified Payments Interface (UPI), third party app providers (TPAPs) shall also provide customers with a facility to lodge disputes and grievances through the same mobile app",
+    "page": 6
+   }
+  ],
+  "kind": "new_direction",
+  "action_required": "yes",
+  "action": "Resolve failed transactions within the specified turn-around time, pay auto-reversal compensation to customers, set up an ODR system, and run digital safety campaigns.",
+  "action_quote": "All operators and participants of authorised payment systems shall resolve failed transactions within the TAT, and pay compensation to customers for delay beyond the TAT",
+  "action_page": 2,
+  "effective_date": {
+   "date": "2026-12-24",
+   "quote": "These Directions shall be called the “Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026” and shall be effective immediately from the date of issuance.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 0
+  },
+  "amends": "none"
+ }
+}

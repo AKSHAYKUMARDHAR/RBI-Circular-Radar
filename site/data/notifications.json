@@ -1,6 +1,301 @@
 {
  "notifications": [
   {
+   "id": 13808,
+   "rbi_no": null,
+   "date": "2026-12-24",
+   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF",
+   "pages": 15,
+   "sha256": "1418127d4d242758e95437711a2b91c279061ce4d14506f8988d582f134c9eb2",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Payment system providers and participants must comply with consolidated guidelines on payment systems, including geo-tagging, fraud reporting, and due diligence.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants",
+     "source": "both",
+     "type": "payment_operators",
+     "label": "Other payment system operators (card networks, ATM operators, BBPOUs, TReDS)"
+    },
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants",
+     "source": "both",
+     "type": "ppi_issuers",
+     "label": "PPI issuers (wallets, prepaid cards)"
+    },
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants",
+     "source": "both",
+     "type": "payment_aggregators",
+     "label": "Payment aggregators"
+    },
+    {
+     "status": "verified",
+     "page": 11,
+     "quote": "Under this facility, payments through a pre-sanctioned credit line issued by a Scheduled Commercial Bank",
+     "source": "model",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    },
+    {
+     "status": "check",
+     "page": 11,
+     "quote": "Under this facility, payments through a pre-sanctioned credit line issued by a Scheduled Commercial Bank",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-24",
+    "status": "verified",
+    "page": 2,
+    "quote": "shall be effective immediately from the date of issuance",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 0,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-24T14:44:54Z"
+  },
+  {
+   "id": 13807,
+   "rbi_no": "RBI/DPSS/2026-27/484",
+   "date": "2026-12-24",
+   "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF",
+   "pages": 9,
+   "sha256": "43cee8c9ba6d2bfb4a0f523b3b304214f473d59314d7500286ee0189f8c0505e",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Resolve failed transactions within the specified turn-around time, pay auto-reversal compensation to customers, set up an ODR system, and run digital safety campaigns.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "All operators and participants of authorised payment systems shall resolve failed transactions within the TAT, and pay compensation to customers for delay beyond the TAT"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks)",
+     "source": "both",
+     "type": "payment_operators",
+     "label": "Other payment system operators (card networks, ATM operators, BBPOUs, TReDS)"
+    },
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks)",
+     "source": "rules",
+     "type": "ppi_issuers",
+     "label": "PPI issuers (wallets, prepaid cards)"
+    },
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks)",
+     "source": "rules",
+     "type": "payment_aggregators",
+     "label": "Payment aggregators"
+    },
+    {
+     "status": "verified",
+     "page": 6,
+     "quote": "In addition to the above channels, in case of mobile phone-based systems like Unified Payments Interface (UPI), third party app providers (TPAPs) shall also provide customers with a facility to lodge disputes and grievances through the same mobile app",
+     "source": "model",
+     "type": "other",
+     "label": "Others addressed (market participants, agencies, the public)"
+    },
+    {
+     "status": "check",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    },
+    {
+     "status": "check",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    },
+    {
+     "status": "check",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "payments_banks",
+     "label": "Payments banks"
+    },
+    {
+     "status": "check",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "regional_rural_banks",
+     "label": "Regional rural banks"
+    },
+    {
+     "status": "check",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "local_area_banks",
+     "label": "Local area banks"
+    },
+    {
+     "status": "check",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    },
+    {
+     "status": "check",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    },
+    {
+     "status": "check",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants (banks and non-banks).",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "nbfcs",
+     "label": "NBFCs (including HFCs)"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-24",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall be effective immediately from the date of issuance",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 0,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-24T14:44:16Z"
+  },
+  {
+   "id": 13806,
+   "rbi_no": null,
+   "date": "2026-12-24",
+   "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/483MD234CE71310B5406C882267FD20999F9A.PDF",
+   "pages": 33,
+   "sha256": "1aa1a17255e3a135a9eb65162b5a7fbb35b6f686dbea08e7462db8aa3df0ce6b",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Ensure compliance with operational governance, data storage, outsourcing, dispute resolution, and takeover requirements for payment systems.",
+   "action_evidence": {
+    "page": 2,
+    "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants",
+     "source": "both",
+     "type": "payment_operators",
+     "label": "Other payment system operators (card networks, ATM operators, BBPOUs, TReDS)"
+    },
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants",
+     "source": "both",
+     "type": "ppi_issuers",
+     "label": "PPI issuers (wallets, prepaid cards)"
+    },
+    {
+     "status": "verified",
+     "page": 2,
+     "quote": "The provisions of these Directions shall be applicable to payment system providers and system participants",
+     "source": "both",
+     "type": "payment_aggregators",
+     "label": "Payment aggregators"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-24",
+    "status": "verified",
+    "page": 2,
+    "quote": "shall be effective immediately from the date of issuance",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-24T14:44:08Z"
+  },
+  {
    "id": 13805,
    "rbi_no": "RBI/DOR/2026-27/349",
    "date": "2026-12-22",
@@ -6603,7 +6898,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-12-22T16:35:27Z",
+ "generated_at": "2026-12-24T14:44:54Z",
  "entity_types": [
   {
    "type": "commercial_banks",
