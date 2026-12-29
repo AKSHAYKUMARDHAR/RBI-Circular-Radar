@@ -1,6 +1,514 @@
 {
  "notifications": [
   {
+   "id": 13818,
+   "rbi_no": "RBI/DOR/2026-27/359",
+   "date": "2026-12-29",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3592509EE8104A64D308617BF1B078CED0A.PDF",
+   "pages": 2,
+   "sha256": "8dc20caae47c93cda94bf31298b9d66f18c080bae071892c849babf54bf0ee07",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Rural co-operative banks must comply with the updated cybersecurity, digital payment security, and fraud risk management directions for digital banking services.",
+   "action_evidence": null,
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026",
+     "source": "rules",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-29",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall be effective immediately",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:47:30Z"
+  },
+  {
+   "id": 13817,
+   "rbi_no": "RBI/DOR/2026-27/358",
+   "date": "2026-12-29",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT358AE51141256F74EB2A65525FA8F064F94.PDF",
+   "pages": 2,
+   "sha256": "677d500897127178ddbf4b1c1e7823bf20a2a5715d87adec7cc05d83aaf87c7e",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Urban co-operative banks must comply with updated digital channel authorisation and risk management guidelines.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The Amendment Directions shall modify the Master Direction as under:"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-29",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall be effective immediately",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:47:21Z"
+  },
+  {
+   "id": 13816,
+   "rbi_no": "RBI/DOR/2026-27/357",
+   "date": "2026-12-29",
+   "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT357330D76FF5A3045DFBEF73E9265A7CF34.PDF",
+   "pages": 2,
+   "sha256": "ee9812688a9317b9fe90628d1253ec40878d2e0ce8b0f7889231dd53429dbfd9",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Ensure compliance with updated cybersecurity, digital payment security, and fraud risk management directions.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The following instructions shall be applicable for banks offering digital banking services: (1) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "regional_rural_banks",
+     "label": "Regional rural banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026",
+     "source": "rules",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-29",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall be effective immediately",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:47:05Z"
+  },
+  {
+   "id": 13815,
+   "rbi_no": "RBI/DOR/2026-27/356",
+   "date": "2026-12-29",
+   "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT356BFA829FCD20D43078A65061D245225F9.PDF",
+   "pages": 2,
+   "sha256": "5ae3678eb301143298a713d1d5a16a9c6046f52b374199dbfe2458417b5742ae",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Local Area Banks must comply with the updated technology, cybersecurity, and fraud risk management directions for digital banking channels.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The Amendment Directions shall modify the Master Direction as under:"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "local_area_banks",
+     "label": "Local area banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026",
+     "source": "rules",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-29",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall be effective immediately",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 0,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:47:00Z"
+  },
+  {
+   "id": 13814,
+   "rbi_no": "RBI/DOR/2026-27/355",
+   "date": "2026-12-29",
+   "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT355A658A44F6A414A51BC618A0AFADBFBED.PDF",
+   "pages": 2,
+   "sha256": "c0410e19e9a50246352f0f20dcc295740aee26be40aff688ca573078b06a779b",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Payments banks must comply with the updated IT outsourcing, cybersecurity, digital payment security, and fraud risk management directions.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The following instructions shall be applicable for banks offering digital banking services"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "payments_banks",
+     "label": "Payments banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-29",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall be effective immediately",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:46:39Z"
+  },
+  {
+   "id": 13813,
+   "rbi_no": "RBI/DOR/2026-27/354",
+   "date": "2026-12-29",
+   "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3544F92577ADE02478CBDEBB56519D978B0.PDF",
+   "pages": 2,
+   "sha256": "c35dc8427aeabb7ffcfa03789f2bc13278ebf2b84b9483d3f3d65cef0f61b7c6",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Ensure compliance with updated IT outsourcing, cybersecurity, digital payment security, and fraud risk management guidelines for digital banking services.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "The Amendment Directions shall modify the Master Direction as under"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-29",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall be effective immediately",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:46:35Z"
+  },
+  {
+   "id": 13812,
+   "rbi_no": "RBI/DOR/2026-27/353",
+   "date": "2026-12-29",
+   "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3532E92186C024A4C988934D07041D07B78.PDF",
+   "pages": 2,
+   "sha256": "1047ff891fb93a9903d247b89ef65071ad366a6736efec307c557c267ded1177",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Commercial banks must comply with the updated cybersecurity, risk management, outsourcing, and digital payment security guidelines.",
+   "action_evidence": null,
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+     "source": "both",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-29",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall be effective immediately",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:46:26Z"
+  },
+  {
+   "id": 13811,
+   "rbi_no": "RBI/2026-27/352",
+   "date": "2026-01-09",
+   "title": "Government Sponsored Schemes - Implementation",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT352D0C28AC2DC5C4C8C95F85F0AB41A6189.PDF",
+   "pages": 5,
+   "sha256": "29010a384479443b923668582390d582b38431fe72c5bdec26baf89f58e329f8",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Ensure effective implementation of the specified government sponsored schemes and furnish prescribed returns through the CIMS portal.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "Banks are accordingly advised to ensure effective implementation of the following schemes, as applicable to them, in accordance with the respective guidelines"
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co- operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Banks), Non-Banking Financial Companies (excluding Housing Finance Companies)",
+     "source": "both",
+     "type": "small_finance_banks",
+     "label": "Small finance banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co- operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Banks), Non-Banking Financial Companies (excluding Housing Finance Companies)",
+     "source": "both",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co- operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Banks), Non-Banking Financial Companies (excluding Housing Finance Companies)",
+     "source": "both",
+     "type": "rural_coop_banks",
+     "label": "Rural co-operative banks (StCBs, DCCBs)"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co- operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Banks), Non-Banking Financial Companies (excluding Housing Finance Companies)",
+     "source": "both",
+     "type": "regional_rural_banks",
+     "label": "Regional rural banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co- operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Banks), Non-Banking Financial Companies (excluding Housing Finance Companies)",
+     "source": "both",
+     "type": "urban_coop_banks",
+     "label": "Urban co-operative banks"
+    },
+    {
+     "status": "check",
+     "page": 1,
+     "quote": "Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co- operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Banks), Non-Banking Financial Companies (excluding Housing Finance Companies)",
+     "note": "the model says this applies, but its quote doesn't name this type; read the notice to confirm",
+     "source": "model",
+     "type": "nbfcs",
+     "label": "NBFCs (including HFCs)"
+    }
+   ],
+   "effective_date": {
+    "status": "check",
+    "page": 1,
+    "quote": "December 29, 2026",
+    "note": "model read 2026-12-29 but its quote doesn't show it"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:46:21Z"
+  },
+  {
+   "id": 13810,
+   "rbi_no": "RBI/DOR/2026-27/351",
+   "date": "2026-12-29",
+   "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT351516C9A01E5DC4702AD0273AFDD216C85.PDF",
+   "pages": 1,
+   "sha256": "79dfdcbdaf566e7c3b08dccdd3f8c811075ec0c6722add295e44a80bc458e3e8",
+   "kind": "amendment",
+   "action_required": "yes",
+   "action": "Commercial banks must comply with the deletion of paragraph 72 and the removal of SCC references from paragraph 74.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "These Amendment Directions shall modify the Directions as under: i) In Chapter IV, paragraph 72 stands deleted. ii) In paragraph 74, the words “/SCC” shall be deleted."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+     "source": "both",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    }
+   ],
+   "effective_date": {
+    "value": "2026-12-29",
+    "status": "verified",
+    "page": 1,
+    "quote": "shall come into force with immediate effect",
+    "source": "both"
+   },
+   "comply_by": [],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025",
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T17:46:10Z"
+  },
+  {
    "id": 13809,
    "rbi_no": "RBI/2026-27/350",
    "date": "2026-12-29",
@@ -6964,7 +7472,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-12-29T09:59:11Z",
+ "generated_at": "2026-12-29T17:47:30Z",
  "entity_types": [
   {
    "type": "commercial_banks",

@@ -1,0 +1,40 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13812",
+ "sha256": "1047ff891fb93a9903d247b89ef65071ad366a6736efec307c557c267ded1177",
+ "pages_shown": [
+  1,
+  2
+ ],
+ "usage": {
+  "input_tokens": 1825,
+  "output_tokens": 287
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "commercial_banks",
+    "quote": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Commercial banks must comply with the updated cybersecurity, risk management, outsourcing, and digital payment security guidelines.",
+  "action_quote": "The following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing... (2) Reserve Bank of India (Commercial Banks - Cybersecurity...)",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-29",
+   "quote": "These Directions shall be effective immediately.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025"
+ }
+}

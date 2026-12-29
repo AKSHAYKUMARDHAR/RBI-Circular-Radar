@@ -1,0 +1,40 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13818",
+ "sha256": "8dc20caae47c93cda94bf31298b9d66f18c080bae071892c849babf54bf0ee07",
+ "pages_shown": [
+  1,
+  2
+ ],
+ "usage": {
+  "input_tokens": 1816,
+  "output_tokens": 366
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "rural_coop_banks",
+    "quote": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Rural co-operative banks must comply with the updated cybersecurity, digital payment security, and fraud risk management directions for digital banking services.",
+  "action_quote": "The following instructions shall be applicable for banks offering digital banking services: (1) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026... (2) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026... (3) Reserve Bank of India (Rural Co-operative Banks - Fraud Risk Management) Directions, 2026",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-29",
+   "quote": "These Directions shall be effective immediately.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 1
+  },
+  "amends": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025"
+ }
+}

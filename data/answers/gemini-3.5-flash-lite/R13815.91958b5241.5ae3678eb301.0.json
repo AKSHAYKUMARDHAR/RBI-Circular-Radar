@@ -1,0 +1,40 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "91958b5241",
+ "doc": "R13815",
+ "sha256": "5ae3678eb301143298a713d1d5a16a9c6046f52b374199dbfe2458417b5742ae",
+ "pages_shown": [
+  1,
+  2
+ ],
+ "usage": {
+  "input_tokens": 1855,
+  "output_tokens": 269
+ },
+ "answer": {
+  "applies_to": [
+   {
+    "entity_type": "local_area_banks",
+    "quote": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "page": 1
+   }
+  ],
+  "kind": "amendment",
+  "action_required": "yes",
+  "action": "Local Area Banks must comply with the updated technology, cybersecurity, and fraud risk management directions for digital banking channels.",
+  "action_quote": "The Amendment Directions shall modify the Master Direction as under:",
+  "action_page": 1,
+  "effective_date": {
+   "date": "2026-12-29",
+   "quote": "These Directions shall be effective immediately.",
+   "page": 1
+  },
+  "comply_by": [],
+  "comments_by": {
+   "date": "none",
+   "quote": "none",
+   "page": 0
+  },
+  "amends": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025"
+ }
+}
