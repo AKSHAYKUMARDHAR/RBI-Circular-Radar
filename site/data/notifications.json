@@ -1,6 +1,72 @@
 {
  "notifications": [
   {
+   "id": 13809,
+   "rbi_no": "RBI/2026-27/350",
+   "date": "2026-12-29",
+   "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3503EA23F08B6BC429FB31034542EBB00FB.PDF",
+   "pages": 2,
+   "sha256": "00f2e1fb0e35a84930a89eaf722c53adc046015c70d13cd9fe733998c18b9344",
+   "kind": "new_direction",
+   "action_required": "yes",
+   "action": "Authorised Persons must publish website disclosures on charges, documents, timelines, and grievance matrices, put in place policies, and establish helpdesks.",
+   "action_evidence": {
+    "page": 1,
+    "quote": "all APs shall ensure similar disclosures on their websites by January 15, 2027."
+   },
+   "applies_to": [
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Directions, 2025",
+     "source": "rules",
+     "type": "commercial_banks",
+     "label": "Commercial banks"
+    },
+    {
+     "status": "verified",
+     "page": 1,
+     "quote": "To All Authorised Persons",
+     "source": "both",
+     "type": "authorised_dealers",
+     "label": "Authorised dealers and money changers"
+    }
+   ],
+   "effective_date": {
+    "status": "check",
+    "page": 1,
+    "quote": "December 29, 2026",
+    "note": "model read 2026-12-29 but its quote doesn't show it"
+   },
+   "comply_by": [
+    {
+     "value": "2027-01-15",
+     "status": "verified",
+     "page": 1,
+     "quote": "all APs shall ensure similar disclosures on their websites by January 15, 2027.",
+     "what": "Ensure similar disclosures on their websites.",
+     "source": "both"
+    }
+   ],
+   "comments_by": {
+    "value": "none",
+    "status": "none",
+    "page": 1,
+    "quote": "none",
+    "source": "model"
+   },
+   "amends": null,
+   "reader": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "91958b5241",
+    "rules_only": false,
+    "error": null
+   },
+   "read_at": "2026-12-29T09:59:11Z"
+  },
+  {
    "id": 13808,
    "rbi_no": null,
    "date": "2026-12-24",
@@ -6898,7 +6964,7 @@
    "read_at": "2026-10-09T13:58:14Z"
   }
  ],
- "generated_at": "2026-12-24T14:44:54Z",
+ "generated_at": "2026-12-29T09:59:11Z",
  "entity_types": [
   {
    "type": "commercial_banks",
